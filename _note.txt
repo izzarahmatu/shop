@@ -1,0 +1,4 @@
+EMAIL       :   admin@example.com
+PASSWORD    :   password
+masuk admin http://localhost/penjualan/
+masuk toko pengunjung http://localhost/penjualan/pos.php
